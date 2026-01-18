@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рыболовный Калькулятор | Мастер Снастей</title>
+    <meta name="description" content="Универсальный помощник рыболова: расчет прикормки, конвертер тестов и дистанции.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="logo">
+                <i data-lucide="waves" class="logo-icon"></i>
+                <span class="logo-text">FISHER<span>CALC</span></span>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-tab="bait">
+                    <i data-lucide="container"></i>
+                    <span>Прикормка</span>
+                </button>
+                <button class="nav-btn" data-tab="converter">
+                    <i data-lucide="refresh-cw"></i>
+                    <span>Конвертер</span>
+                </button>
+                <button class="nav-btn" data-tab="distance">
+                    <i data-lucide="gauge"></i>
+                    <span>Дистанция</span>
+                </button>
+                <button class="nav-btn" data-tab="calendar">
+                    <i data-lucide="moon"></i>
+                    <span>Календарь</span>
+                </button>
+            </nav>
+        </header>
+
+        <main class="main-content" id="main-content">
+            <!-- Content will be injected by script.js -->
+            <div class="loader">
+                <div class="spinner"></div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 FisherCalc Pro. Ни хвоста, ни чешуи!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
